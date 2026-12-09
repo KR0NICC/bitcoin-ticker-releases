@@ -8,7 +8,13 @@ Um visor pequeno que fica na barra de tarefas do Windows e mostra o preço do Bi
 
 ## ⬇️ Download
 
-Baixe o **`BitcoinTicker.exe`** na página de [**Releases**](../../releases/latest) e dê dois cliques. Não precisa instalar nada.
+1. Baixe o **`BitcoinTicker.exe`** na página de [**Releases**](../../releases/latest).
+2. Abra o arquivo e clique em **Sim** para instalar. Não precisa de administrador.
+3. Pronto: o visor aparece na barra de tarefas e **abre sozinho junto com o Windows**, até você desinstalar.
+
+Para **desinstalar**: botão direito no visor > *Desinstalar...*, ou **Configurações > Aplicativos > Aplicativos instalados > Bitcoin Ticker**.
+
+Para **atualizar**: baixe a versão nova e abra o `.exe`. Ele substitui a versão instalada.
 
 > O Windows pode mostrar o aviso **"O Windows protegeu o computador"**, porque o app não tem assinatura digital paga. Para abrir, clique em **Mais informações** e depois em **Executar assim mesmo**.
 
@@ -20,7 +26,7 @@ Requisitos: Windows 10 ou 11 (o .NET Framework 4.8 já vem instalado).
 - Um botão troca a moeda entre **R$** e **US$**.
 - **Seu Dinheiro**: clique em **✎ BTC**, digite quantos bitcoins você tem e veja quanto isso vale.
 - Dá para **arrastar** o visor para qualquer lugar. A posição fica salva.
-- O **botão direito** abre as opções: atualizar agora, intervalo, iniciar com o Windows, posição padrão e sair.
+- O **botão direito** abre as opções: atualizar agora, intervalo, posição padrão, fechar e desinstalar.
 - Ele some sozinho quando um jogo ou vídeo está em tela cheia.
 
 ## De onde vem o preço?
