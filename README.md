@@ -14,7 +14,7 @@ Um visor pequeno que fica na barra de tarefas do Windows e mostra o preço do Bi
 
 Para **desinstalar**: botão direito no visor > *Desinstalar...*, ou **Configurações > Aplicativos > Aplicativos instalados > Bitcoin Ticker**.
 
-Para **atualizar**: baixe o instalador da versão nova e rode. Ele substitui a versão instalada.
+**Atualizações são automáticas** (a partir da v1.3.0): o visor procura versão nova ao abrir e a cada 6 horas, e se atualiza sozinho. Para procurar na hora: botão direito > *Procurar atualizações*.
 
 > O Windows pode mostrar o aviso **"O Windows protegeu o computador"**, porque o app não tem assinatura digital paga. Para abrir, clique em **Mais informações** e depois em **Executar assim mesmo**.
 
