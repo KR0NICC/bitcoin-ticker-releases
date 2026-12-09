@@ -3,7 +3,7 @@
 Um visor pequeno que fica na barra de tarefas do Windows e mostra o preço do Bitcoin em tempo quase real, em **R$** ou **US$**. Ele também mostra quanto vale o seu saldo.
 
 ```
-₿ R$ 273.218,00 | Seu Dinheiro: R$ 1.366,09  [R$] [✎ BTC]
+₿ R$ 273.218,00 | SEU DINHEIRO: R$ 1.366,09  [R$] [✎ BTC]
 ```
 
 ## ⬇️ Download
@@ -25,9 +25,11 @@ Requisitos: Windows 10 ou 11 (o .NET Framework 4.8 já vem instalado).
 - O preço do BTC atualiza a cada 5 segundos (dá para escolher 3, 10, 30 ou 60 s). Fica verde quando sobe e vermelho quando cai.
 - Um botão troca a moeda entre **R$** e **US$**.
 - **Seu Dinheiro**: clique em **✎ BTC**, digite quantos bitcoins você tem e veja quanto isso vale.
-- Dá para **arrastar** o visor para qualquer lugar. A posição fica salva.
-- O **botão direito** abre as opções: atualizar agora, intervalo, posição padrão, fechar e desinstalar.
-- Ele some sozinho quando um jogo ou vídeo está em tela cheia.
+- **Encaixe automático:** fica sozinho num espaço livre da barra, **sem tampar nenhum ícone**, e se reposiciona quando apps abrem ou fecham. Se você arrastar, ele fica onde você colocar.
+- **Modo jogo:** com um jogo em tela cheia (CS2 etc.), o visor some e para tudo (preço, atualizações), usando 0% de CPU. Roda com prioridade baixa e no modo de eficiência do Windows 11.
+- Visual preto e dourado, com detalhes em branco neon.
+- O **botão direito** abre as opções: atualizar agora, intervalo, encaixar automaticamente, procurar atualizações, fechar e desinstalar.
+
 
 ## De onde vem o preço?
 
